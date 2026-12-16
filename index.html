@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Dealer — Builder of Nigerian Products</title>
+<meta name="description" content="Digital Dealer builds products for Nigeria: Kineo rides, Emporos shop restocking, UniPred campus prediction markets.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2308120e'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%2335d99a' text-anchor='middle'>D</text></svg>">
+<style>
+  :root{--bg:#08120e;--card:#10221a;--card2:#142c22;--em:#35d99a;--mint:#8ff0bc;--amber:#e8c476;--txt:#f2f7f3;--mut:#a8bcb0;--line:#284638}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(900px 500px at 80% -10%,#123527 0,var(--bg) 55%);color:var(--txt);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+  .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px}
+  .mark{width:42px;height:42px;border-radius:12px;background:var(--card2);border:1px solid var(--line);display:grid;place-items:center;color:var(--em);font-size:22px;font-weight:900}
+  nav{display:flex;gap:22px;color:var(--mut);font-size:15px}
+  nav a:hover{color:var(--em)}
+  .hero{padding:70px 0 56px;max-width:780px}
+  .badge{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--mint);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:22px}
+  h1{font-size:clamp(42px,7vw,72px);line-height:1.05;letter-spacing:-.02em}
+  h1 .em{color:var(--em)}
+  .sub{color:var(--mut);font-size:19px;margin:22px 0 32px;max-width:640px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;font-size:16px}
+  .btn.primary{background:var(--em);color:#06251a}
+  .btn.ghost{border:1px solid var(--line);background:var(--card)}
+  section{padding:44px 0}
+  h2{font-size:32px;letter-spacing:-.01em;margin-bottom:8px}
+  .lead{color:var(--mut);margin-bottom:28px;max-width:620px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+  .card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .2s,border-color .2s}
+  .card:hover{transform:translateY(-4px);border-color:var(--em)}
+  .card .icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:26px;font-weight:900}
+  .kineo .icon{background:#0a1a2c;color:#7fe3a8;border:1px solid #1d3a52}
+  .emporos .icon{background:#0d2a1f;color:var(--em);border:1px solid var(--line)}
+  .unipred .icon{background:#1c1a08;color:#d8e36a;border:1px solid #3a3818}
+  .card h3{font-size:24px}
+  .card p{color:var(--mut);flex:1}
+  .tags{display:flex;gap:8px;flex-wrap:wrap}
+  .tag{font-size:12px;font-weight:600;color:var(--mint);border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+  .visit{font-weight:700;color:var(--em)}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+  @media(max-width:760px){.about{grid-template-columns:1fr}nav{display:none}}
+  .about p{color:var(--mut);margin-bottom:16px}
+  .stack{display:flex;gap:8px;flex-wrap:wrap}
+  .contact{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:26px;padding:44px;text-align:center}
+  .contact p{color:var(--mut);margin:12px auto 28px;max-width:520px}
+  footer{padding:36px 0 48px;color:var(--mut);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/"><span class="mark">D</span>Digital Dealer</a>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/Prosperlinho" target="_blank" rel="noreferrer">GitHub</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <span class="badge">● Building in Nigeria</span>
+    <h1>I build products<br>for <span class="em">real Nigerian</span><br>problems.</h1>
+    <p class="sub">I'm Digital Dealer — a product builder shipping tools for transport, trade and campus life. Three products live, more on the way.</p>
+    <div class="cta">
+      <a class="btn primary" href="#products">See my products</a>
+      <a class="btn ghost" href="#contact">Work with me</a>
+    </div>
+  </div>
+
+  <section id="products">
+    <h2>Products</h2>
+    <p class="lead">Live products, built end to end — design, code, payments and deployment.</p>
+    <div class="grid">
+      <a class="card kineo" href="https://a9-gamma.vercel.app" target="_blank" rel="noreferrer">
+        <div class="icon">K</div>
+        <h3>Kineo</h3>
+        <p>Local rides, fairly priced. A ride-hailing app for Abakaliki, Ebonyi — book a ride, track your driver, pay from your wallet.</p>
+        <div class="tags"><span class="tag">Transport</span><span class="tag">Abakaliki</span><span class="tag">Live</span></div>
+        <span class="visit">Visit Kineo →</span>
+      </a>
+      <a class="card emporos" href="https://emporos-mu.vercel.app" target="_blank" rel="noreferrer">
+        <div class="icon">E</div>
+        <h3>Emporos</h3>
+        <p>A restocking agent for Nigerian shops. Just say “I need egg” — Emporos finds the closest supplier, shows your budget range, and lets you discuss price and delivery directly.</p>
+        <div class="tags"><span class="tag">Commerce</span><span class="tag">AI agent</span><span class="tag">Live</span></div>
+        <span class="visit">Visit Emporos →</span>
+      </a>
+      <a class="card unipred" href="https://unipred.site" target="_blank" rel="noreferrer">
+        <div class="icon">U</div>
+        <h3>UniPred</h3>
+        <p>Campus prediction markets. Students trade YES/NO on real outcomes, climb the weekly leaderboard, and win from the prize pool.</p>
+        <div class="tags"><span class="tag">Campus</span><span class="tag">Prediction markets</span><span class="tag">Live</span></div>
+        <span class="visit">Visit UniPred →</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>I build for the people around me — riders who need fair prices, shop owners who need stock without the stress, students who want a stake in what's happening on campus.</p>
+        <p>Every product here is live and in real users' hands. I ship fast, listen to feedback, and fix what isn't working.</p>
+      </div>
+      <div>
+        <p style="color:var(--txt);font-weight:700">What I work with</p>
+        <div class="stack">
+          <span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span>
+          <span class="tag">Supabase</span><span class="tag">Convex</span><span class="tag">Paystack</span>
+          <span class="tag">Celo</span><span class="tag">AI agents</span><span class="tag">Vercel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Let's build something</h2>
+      <p>Have a product idea, a partnership, or feedback on Kineo, Emporos or UniPred? My door is open.</p>
+      <div class="cta" style="justify-content:center">
+        <a class="btn primary" href="https://github.com/Prosperlinho" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn ghost" href="#products">See products</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Digital Dealer</span>
+    <span>Built in Nigeria 🇳🇬</span>
+  </footer>
+</div>
+</body>
+</html>
